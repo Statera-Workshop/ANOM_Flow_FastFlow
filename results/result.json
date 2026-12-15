@@ -1,0 +1,16 @@
+{
+ "name": "anom_fastflow",
+ "group": "ANOM",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, AUROC above 0.6",
+ "metric": "AUROC",
+ "value": 0.7871,
+ "chance": 0.5,
+ "first10_loss": -1.4484,
+ "last10_loss": -1.67502,
+ "gpu_h": 0.015,
+ "gpu": "1",
+ "date": "2026-12-14 13:13",
+ "notes": "FastFlow (Yu et al. 2021) simplified: 4 affine coupling blocks (3x3 conv) on frozen layer2 features; normal train 7433, test 6699 (4848 anomalies); steps 3000"
+}
